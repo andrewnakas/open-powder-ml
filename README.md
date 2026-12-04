@@ -21,7 +21,7 @@ contract as any other competitor:
 ## Standing
 
 <!-- scoreboard:start -->
-_Updated 2026-12-03 21:11 UTC from PowderBench leaderboards._
+_Updated 2026-12-04 11:18 UTC from PowderBench leaderboards._
 
 ### alps — **#12** of 16 (Powder Accuracy 10.6, 28 rounds)
 
