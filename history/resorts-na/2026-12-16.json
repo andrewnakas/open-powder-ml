@@ -4,11 +4,11 @@
  "final": false,
  "merged": false,
  "pr": "https://github.com/andrewnakas/powderbench/pull/1872",
- "submissions": 1,
- "submitted_utc": "2026-12-15T01:48:35+00:00",
+ "submissions": 2,
+ "submitted_utc": "2026-12-15T05:05:51+00:00",
  "tiers": {
-  "t1": 143,
-  "t1x": 1
+  "t1": 142,
+  "t1x": 2
  },
  "updates": 0
 }
