@@ -1,11 +1,11 @@
 {
  "bundle": null,
- "cycle": "2026-12-28T12Z",
- "final": false,
+ "cycle": "2026-12-29T00Z",
+ "final": true,
  "merged": false,
- "pr": "https://github.com/andrewnakas/powderbench/pull/2421",
- "submissions": 3,
- "submitted_utc": "2026-12-28T19:38:23+00:00",
+ "pr": "https://github.com/andrewnakas/powderbench/pull/2474",
+ "submissions": 4,
+ "submitted_utc": "2026-12-29T18:05:13+00:00",
  "tiers": {
   "t0": 633
  },
